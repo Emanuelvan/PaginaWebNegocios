@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore de Emanuel Vanegas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GameStore de Emanuel Vanegas</h1>
+    </header>
+
+    <main class="container">
+        <div id="productos-container">
+            <h2 style="text-align: center;">Nuestros Juegos</h2>
+            <div id="productos">
+            </div>
+        </div>
+        <div class="carrito-container">
+            <div class="carrito">
+                <h2>🧾 Carrito de Compras (0)</h2>
+                <ul id="lista-carrito">
+                </ul>
+                <p><strong>Total: $<span id="total">0.00</span></strong></p>
+                <button class="vaciar" onclick="vaciarCarrito()">🧼 Vaciar Carrito</button>
+            </div>
+        </div>
+    </main>
+    <div id="custom-modal" class="modal-overlay">
+        <div class="modal-content">
+            <p id="modal-message">Mensaje de ejemplo</p>
+            <div id="modal-buttons">
+                <button id="modal-confirm">Aceptar</button>
+                <button id="modal-cancel">Cancelar</button>
+            </div>
+        </div>
+    </div>
+    <script src="productos.js" defer></script>
+</body>
+</html>
